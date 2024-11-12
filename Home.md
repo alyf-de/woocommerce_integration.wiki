@@ -19,5 +19,6 @@ Here are the fields:
 
 
 Furthermore, you can configure:
-1. Stock Sync
-2. Order Sync
+1. Webhooks
+2. Stock Sync
+3. Order Sync
