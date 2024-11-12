@@ -2,11 +2,22 @@
 
 Setup your connection via **WooCommerce Setup** DocType:
 
-<img width="600" alt="Screenshot 2024-03-05 at 2 49 38 PM" src="https://github.com/alyf-de/woocommerce_integration/assets/25857446/7c3da323-dd40-464f-b60d-c91d97d7cdac">
+<img width="600" alt="Screenshot 2024-03-05 at 2 49 38 PM" src="https://github.com/user-attachments/assets/8b9b7f11-0391-489c-a9a5-0d8a2f7a4273">
 
-### Stock Sync
-Sync Stock in an event based manner i.e. on stock transaction submission:
-<img width="800" alt="Screenshot 2024-03-05 at 2 49 39 PM" src="https://github.com/alyf-de/woocommerce_integration/assets/25857446/5a6aacc8-e0c2-4c4d-9c9d-9bf04f08aa1e">
+Here are the fields:
+- **Enable Sync:** To enable WooCommerce activities on your site
+- **Verify SSL**: Enable this to make sure WooCommerce only proceeds over an HTTPS connection. Keep it disabled for local testing.
+- **WooCommerce Webshop URL:** The URL to your WooCommerce store
+- **Consumer Key, Consumer Secret**: Credentials received on making your WooCommerce store accessible via REST APIs. [Reference](https://woocommerce.com/document/woocommerce-rest-api/#generate-api-keys)
+- **Default User:** WooCommerce relevant records will be auto-created on behalf of this user such that the form timeline shows activity by this user
+- **Default UOM:** Sets this UOM in the Items table while creating Sales Orders in ERPNext from WooCommerce
+- **Default Company:** Sets this Company in the document while creating Sales Orders in ERPNext from WooCommerce
+- **Sales Order Series:** Uses this naming series to name Sales Orders created in ERPNext from WooCommerce
+- **Delivery After:** Sets the Sales Order delivery date x days after the order date. Eg. If this setting is set to 7 days, and the order date from WooCommerce is 1st April, then the delivery date for the Sales Order will be 8th April
+- **Tax Account:** Adds a Tax Row to the taxes table with this account for each item if the line item in the WooCommerce order has a `total_tax` 
+- **Shipping Tax Account:** Adds a Tax Row to the taxes table with this account for the overall order if the WooCommerce order contains a `shipping_tax` or a `shipping_total` 
 
-Alternatively, sync Stock in a time based manner i.e. every x minutes:
-<img width="800" alt="Screenshot 2024-03-05 at 2 50 52 PM" src="https://github.com/alyf-de/woocommerce_integration/assets/25857446/c4cd479c-a0a4-48ce-b4e7-66bf0d9a1611">
+
+Furthermore, you can configure:
+1. Stock Sync
+2. Order Sync
