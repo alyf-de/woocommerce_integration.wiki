@@ -21,4 +21,4 @@ Here are the fields:
 Furthermore, you can configure:
 1. Webhooks
 2. [Stock Sync](Stock-Sync)
-3. Order Sync
+3. [Order Sync](Order-Sync)
